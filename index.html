@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Wishes for Your Exam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Snowfall Background -->
+    <div class="snowfall"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Envelope -->
+        <div class="envelope" onclick="openEnvelope()">
+            <div class="envelope-front">
+                <div class="heart"><i class="fas fa-star"></i></div>
+                <p class="hint">Click to Open</p>
+            </div>
+            <div class="envelope-back"></div>
+            
+            <!-- Letter -->
+            <div class="letter" id="letter">
+                <div class="letter-content">
+                    <div class="letter-header">
+                        <span class="date">Today</span>
+                        <div class="seal">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="greeting">
+                        <h1>Best of Luck!</h1>
+                        <div class="divider"></div>
+                    </div>
+                    
+                    <div class="message">
+                        <div class="hindi-note">
+                            <p>
+                                <i class="fas fa-book"></i>
+                                <strong>Phad 🔥 ke ana exam aaj.....</strong><br>
+                                Aur kya bolu...<br>
+                                Tumhe pata he tumhe kya karna he...<br>
+                                chalo byeeeeee....
+                            </p>
+                        </div>
+                        
+                        <div class="tips">
+                            <!-- <h3><i class="fas fa-lightbulb"></i> Remember:</h3> -->
+                            <ul>
+                                <!-- <li>Stay calm and breathe</li>
+                                <li>Read questions carefully</li>
+                                <li>Manage your time wisely</li>
+                                <li>Trust your preparation</li> -->
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="closing">
+                        <!-- <p>You've got this! 🌟</p> -->
+                        <div class="signature">
+                            <!-- <p>Best wishes,</p> -->
+                            <!-- <p>From a well-wisher</p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Instructions -->
+        <div class="instructions">
+            <p><i class="fas fa-mouse-pointer"></i> Click the envelope to open</p>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="openSound" src="https://assets.mixkit.co/sfx/preview/mixkit-page-turn-single-1106.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
